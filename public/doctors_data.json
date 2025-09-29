@@ -1,0 +1,202 @@
+[
+  {
+    "id": 79,
+    "name": "Dr. João Santos",
+    "specialty": "Cardiologista",
+    "rating": 4.7,
+    "category_id": 2,
+    "bg_color": "bg-blue-200",
+    "image": "https://static.wixstatic.com/media/11062b_f5225aa2240440bcae6fab444e1a4509~mv2.jpg/v1/fill/w_980,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/11062b_f5225aa2240440bcae6fab444e1a4509~mv2.jpg",
+    "description": "Cardiologista clínico, especialista em arritmias e insuficiência cardíaca. Mais de 8 anos de experiência em procedimentos cardíacos."
+  },
+  {
+    "id": 80,
+    "name": "Dr. Rafael Mendes",
+    "specialty": "Cardiologista",
+    "rating": 4.9,
+    "category_id": 2,
+    "bg_color": "bg-red-300",
+    "image": "https://wallpapers.com/images/hd/imagensde-medicos-6yd6x343ny1eabcz.jpg",
+    "description": "Cardiologista especialista em cirurgias cardíacas complexas e transplantes. Referência nacional em cardiologia cirúrgica."
+  },
+  {
+    "id": 81,
+    "name": "Dra. Isabella Costa",
+    "specialty": "Cardiologista",
+    "rating": 4.8,
+    "category_id": 2,
+    "bg_color": "bg-red-400",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.j0c9Y7TB15zjfNO8vmkamgHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Cardiologista especialista em arritmias e eletrofisiologia cardíaca. Experiência em procedimentos minimamente invasivos."
+  },
+  {
+    "id": 82,
+    "name": "Dra. Ana Costa",
+    "specialty": "Farmacêutica",
+    "rating": 4.6,
+    "category_id": 3,
+    "bg_color": "bg-yellow-200",
+    "image": "https://t3.ftcdn.net/jpg/03/24/96/44/360_F_324964463_IhmHEe8PAT97lJ5S1rERZ5qMzSj8ZSei.jpg",
+    "description": "Farmacêutica clínica, especialista em medicamentos e interações. Experiência em farmácia hospitalar e terapia medicamentosa."
+  },
+  {
+    "id": 83,
+    "name": "Dr. Carlos Lima",
+    "specialty": "Farmacêutico",
+    "rating": 4.8,
+    "category_id": 3,
+    "bg_color": "bg-yellow-300",
+    "image": "https://img.freepik.com/fotos-premium/retrato-de-um-medico-senior-em-seu-consultorio-em-um-hospital_255667-43677.jpg",
+    "description": "Farmacêutico hospitalar, especialista em preparação de medicamentos. Experiência em farmácia clínica e terapia medicamentosa."
+  },
+  {
+    "id": 84,
+    "name": "Dra. Camila Rodrigues",
+    "specialty": "Farmacêutica",
+    "rating": 4.7,
+    "category_id": 3,
+    "bg_color": "bg-yellow-400",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.ueELVmr5EZcpgzzZ9F8FiQHaG8?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Farmacêutica clínica especialista em medicamentos oncológicos e terapias personalizadas. Experiência em farmácia hospitalar."
+  },
+  {
+    "id": 86,
+    "name": "Dr. Kristin Watson",
+    "specialty": "Cirurgião Dentista",
+    "rating": 4.8,
+    "category_id": 4,
+    "bg_color": "bg-green-200",
+    "image": "https://th.bing.com/th/id/R.e5d4af2f2853591822a4d4f8943d2083?rik=Kz0edqm3K3tWlw&pid=ImgRaw&r=0",
+    "description": "Dentista clínico, especialista em ortodontia e estética dental. Certificação internacional em ortodontia."
+  },
+  {
+    "id": 85,
+    "name": "Dr. Jenny Wilson",
+    "specialty": "Cirurgião Dentista",
+    "rating": 4.8,
+    "category_id": 4,
+    "bg_color": "bg-orange-200",
+    "image": "https://www.essence.com/wp-content/uploads/2017/10/1508963400/GettyImages-638647058.jpg",
+    "description": "Cirurgião dentista, especialista em implantes e próteses. Mais de 15 anos de experiência em reabilitação oral."
+  },
+  {
+    "id": 87,
+    "name": "Dr. Marcos Ferreira",
+    "specialty": "Dentista",
+    "rating": 4.6,
+    "category_id": 4,
+    "bg_color": "bg-blue-300",
+    "image": "https://img.freepik.com/fotos-premium/retrato-medico-guapo-fondo_488220-19062.jpg",
+    "description": "Dentista, especialista em endodontia e tratamento de canal. Experiência em procedimentos de alta complexidade."
+  },
+  {
+    "id": 88,
+    "name": "Dr. Lucas Oliveira",
+    "specialty": "Cirurgião Dentista",
+    "rating": 4.8,
+    "category_id": 4,
+    "bg_color": "bg-blue-400",
+    "image": "https://img.freepik.com/fotos-gratis/retrato-profissional-jovem-medico_23-2148525023.jpg?w=1060&t=st=1689745680~exp=1689746280~hmac=b7f338420bc79cc6c3319e804de32f015330bd14aa1965409f03b4029a4ca4c8",
+    "description": "Cirurgião dentista especialista em implantes e reabilitação oral. Experiência em cirurgias complexas."
+  },
+  {
+    "id": 89,
+    "name": "Dra. Fernanda Oliveira",
+    "specialty": "Clínico Geral",
+    "rating": 4.9,
+    "category_id": 5,
+    "bg_color": "bg-pink-200",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.mpduFpoZAkqAYUveBSSmyQHaEK?w=960&h=540&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Clínico geral com foco em medicina preventiva e check-ups. Experiência em medicina de família."
+  },
+  {
+    "id": 92,
+    "name": "Dra. Beatriz Santos",
+    "specialty": "Clínico Geral",
+    "rating": 4.6,
+    "category_id": 5,
+    "bg_color": "bg-pink-500",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.MuX4VPiSRvsH8Xjx_020vwHaE8?w=1024&h=683&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Clínica geral especialista em medicina preventiva e saúde da mulher. Experiência em ginecologia e obstetrícia."
+  },
+  {
+    "id": 93,
+    "name": "Dr. Gabriel Silva",
+    "specialty": "Neurologista",
+    "rating": 4.8,
+    "category_id": 5,
+    "bg_color": "bg-purple-200",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.MvqWUUvUKlOJGptyCRf67wHaE7?w=626&h=417&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Neurologista especialista em doenças neurodegenerativas e epilepsia. Experiência em neurologia clínica."
+  },
+  {
+    "id": 90,
+    "name": "Dr. Roberto Alves",
+    "specialty": "Clínico Geral",
+    "rating": 4.7,
+    "category_id": 5,
+    "bg_color": "bg-pink-300",
+    "image": "https://img.freepik.com/fotos-premium/medico-na-superficie-leve_392895-24691.jpg",
+    "description": "Clínico geral, especialista em doenças crônicas e geriatria. Experiência em medicina interna."
+  },
+  {
+    "id": 91,
+    "name": "Dra. Patricia Souza",
+    "specialty": "Clínico Geral",
+    "rating": 4.8,
+    "category_id": 5,
+    "bg_color": "bg-pink-400",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.aXMKOtwaFhQoZ155-HJz9gHaE7?w=667&h=444&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Clínico geral, especialista em medicina de família e pediatria. Experiência em saúde da mulher."
+  },
+  {
+    "id": 98,
+    "name": "Dr. Maria Silva",
+    "specialty": "Cardiologista",
+    "rating": 4.9,
+    "category_id": 2,
+    "bg_color": "bg-red-200",
+    "image": "https://media.licdn.com/dms/image/D5612AQFaqZiYWn0ZUg/article-cover_image-shrink_720_1280/0/1709741681763?e=2147483647&v=beta&t=hG5PiqgLmWjiLkUde-WjiS0rS00tRiaF7k9fVp7GC34",
+    "description": "Cardiologista especialista em cirurgias cardíacas com mais de 10 anos de experiência. Formada pela USP, atua em hospitais de referência."
+  },
+  {
+    "id": 102,
+    "name": "Dra. Ana Costa",
+    "specialty": "Farmacêutica",
+    "rating": 4.6,
+    "category_id": 3,
+    "bg_color": "bg-yellow-200",
+    "image": "https://img.freepik.com/premium-photo/woman-doctor-smile-camera_884296-7315.jpg",
+    "description": "Farmacêutica clínica, especialista em medicamentos e interações. Experiência em farmácia hospitalar e terapia medicamentosa."
+  },
+  {
+    "id": 78,
+    "name": "Dr. Maria Silva",
+    "specialty": "Cardiologista",
+    "rating": 4.9,
+    "category_id": 2,
+    "bg_color": "bg-red-200",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.7esXYaX1i5h-rpwYIXaV8gHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Cardiologista especialista em cirurgias cardíacas com mais de 10 anos de experiência. Formada pela USP, atua em hospitais de referência."
+  },
+  {
+    "id": 103,
+    "name": "Dr. Carlos Lima",
+    "specialty": "Farmacêutico",
+    "rating": 4.8,
+    "category_id": 3,
+    "bg_color": "bg-yellow-300",
+    "image": "https://i.pinimg.com/originals/50/b6/6c/50b66c85eb3d1643c0828d15e19d1285.jpg",
+    "description": "Farmacêutico hospitalar, especialista em preparação de medicamentos. Experiência em farmácia clínica e terapia medicamentosa."
+  },
+  {
+    "id": 105,
+    "name": "Dr. Jenny Wilson",
+    "specialty": "Cirurgião Dentista",
+    "rating": 4.8,
+    "category_id": 4,
+    "bg_color": "bg-orange-200",
+    "image": "https://media.istockphoto.com/photos/experienced-doctor-posing-with-doctor-attending-patient-on-background-picture-id835961978?k=20&m=835961978&s=170667a&w=0&h=ccFmE_OAlkuwNrXGTXGwXkMFZp-MRokbzMUFH2YWWac=",
+    "description": "Cirurgião dentista, especialista em implantes e próteses. Mais de 15 anos de experiência em reabilitação oral."
+  }
+]
